@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="How the Smart Dual-Mode Sign Language Translator Glove is designed to work.">
+  <title>Sign language glove | Salma Bahaa</title>
+  <link rel="icon" href="images/code.jpg">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600&family=Source+Sans+3:wght@400;600&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <nav>
+      <a class="brand" href="index.html">Salma Bahaa</a>
+      <button id="menu-btn" aria-expanded="false" aria-controls="menu">Menu</button>
+      <ul id="menu"><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="projects.html">Projects</a></li><li><a href="project.html" aria-current="page">Glove project</a></li><li><a href="contact.html">Contact</a></li></ul>
+      <button id="theme-btn">Dark mode</button>
+    </nav>
+  </header>
+  <main>
+
+<h1>Smart dual-mode sign language translator glove</h1>
+<p>The goal is a wearable glove that translates sign language into text and speech. It is a project in progress.</p>
+<img class="wide" src="images/glove.jpg" alt="Diagram-style drawing of the glove and its sensors">
+<section><h2>Main parts</h2>
+  <ul><li>ESP32 development board</li><li>Five flex sensors</li><li>MPU6050 motion sensor</li><li>Small OLED screen</li><li>Li-Po battery with a TP4056 charger</li></ul>
+</section>
+<section><h2>Questions</h2>
+  <details><summary>How does it read a sign?</summary><p>Flex sensors measure how much each finger bends, and the MPU6050 measures hand movement.</p></details>
+  <details><summary>What are the two modes?</summary><p>Bluetooth to a phone, or Wi-Fi to a local server.</p></details>
+  <details><summary>How is speech produced?</summary><p>The web interface uses the browser’s Web Speech API.</p></details>
+</section>
+  </main>
+  <footer>
+    <p>Salma Bahaa El-Din Zaki Abdel Muttalib Ghoneim, code 2520472</p>
+    <p><a href="contact.html">Send me a message</a></p>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Projects by Salma Bahaa, filtered by hardware or web.">
+  <title>Projects | Salma Bahaa</title>
+  <link rel="icon" href="images/code.jpg">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600&family=Source+Sans+3:wght@400;600&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <nav>
+      <a class="brand" href="index.html">Salma Bahaa</a>
+      <button id="menu-btn" aria-expanded="false" aria-controls="menu">Menu</button>
+      <ul id="menu"><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="projects.html" aria-current="page">Projects</a></li><li><a href="project.html">Glove project</a></li><li><a href="contact.html">Contact</a></li></ul>
+      <button id="theme-btn">Dark mode</button>
+    </nav>
+  </header>
+  <main>
+
+<h1>My projects</h1>
+<div class="filters">
+  <button data-filter="all" aria-pressed="true">All</button>
+  <button data-filter="hardware" aria-pressed="false">Hardware</button>
+  <button data-filter="web" aria-pressed="false">Web</button>
+</div>
+<div class="grid"><article class="project" data-category="hardware"><img src="images/glove.jpg" alt="Glove with finger sensors"><h2>Sign language glove</h2><p>A wearable that reads finger bending and hand motion.</p><a href="project.html">Read about the glove</a></article><article class="project" data-category="web"><img src="images/website.jpg" alt="Website layout with a header and three boxes"><h2>This portfolio</h2><p>Five responsive pages built without a template.</p><a href="about.html">Learn about this site</a></article></div>
+  </main>
+  <footer>
+    <p>Salma Bahaa El-Din Zaki Abdel Muttalib Ghoneim, code 2520472</p>
+    <p><a href="contact.html">Send me a message</a></p>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>
